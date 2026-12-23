@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Product</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="navbar"></header>
+
+<div class="container">
+    <h1>Add New Product</h1>
+
+    <form id="addForm">
+        <input type="text" id="title" placeholder="Product Name" required>
+
+        <input type="number" id="price" placeholder="Price" min="0" step="any" required>
+
+        <textarea id="description" placeholder="Description" required></textarea>
+
+        <button type="submit">Add Product</button>
+    </form>
+
+    <p id="message" class="message"></p>
+</div>
+
+<script src="js/common.js"></script>
+<script src="js/addProduct.js"></script>
+
+</body>
+</html>
